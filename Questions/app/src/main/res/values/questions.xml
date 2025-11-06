@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Array of questions-->
+    <string-array name="questions">
+        <item>Is water wet</item>
+        <item>A straw has two holes</item>
+        <item>Is this a question</item>
+    </string-array>
+   <!--Array of answers-->
+    <string-array name="answers">
+        <item>False</item>
+        <item>False</item>
+        <item>True</item>
+    </string-array>
+    <!--Array of images-->
+    <string-array name="question_images">
+        <item>@drawable/question1</item>
+        <item>@drawable/question2</item>
+        <item>@drawable/question3</item>
+    </string-array>
+</resources>
